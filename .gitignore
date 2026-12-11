@@ -1,0 +1,14 @@
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.log
+*.pdb
+*.bak
+App_Data/
+bin/
+obj/
+node_modules/
+wwwroot/esm/
+wwwroot/npm/
